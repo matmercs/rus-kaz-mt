@@ -1,0 +1,40 @@
+# системное
+.DS_Store
+.venv/
+.claude/
+.playwright-mcp/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# данные соревнования (не выкладываем)
+machine-translation-part-1/
+
+# промежуточные эксперименты, которые не идут в репо
+baseline_local.ipynb
+baseline_notebook-executed.ipynb
+v2_local.ipynb
+v2_solution.ipynb
+v3_colab.ipynb
+v3_kaggle.ipynb
+v5_colab.ipynb
+v5_kaggle.ipynb
+v6_kaggle.ipynb
+v7_kaggle.ipynb
+v8_bt.ipynb
+v9_train.ipynb
+v9_generate.ipynb
+v9_ensemble.ipynb
+rus-kaz-analysis.ipynb
+rus-kaz-training.ipynb
+rus-kaz-inference.ipynb
+
+# старые/промежуточные сабмиты и кандидаты
+baseline_submission.csv
+submission_v4.csv
+submission_v9.csv
+candidates_seed*.csv
+
+# черновики заметок
+journey_v7_to_v9.md
+rus-kaz-report.md
